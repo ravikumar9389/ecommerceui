@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topoco</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="container top-nav">
+            <a href="#" class="logo"><img src="img/logo-black.png" alt=""></a>
+            <form action="" class="search">
+                <input type="search" placeholder="Search for products...">
+                <button type="submit">Search</button>
+            </form>
+            <div class="cart-header">
+                <div onclick="open_cart()" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-item-count" class="count-item">0</span>
+                </div>
+                <div class="total-price">
+                    <p>My Cart</p>
+                    <p class="price-cart-head">$0</p>
+                </div>
+            </div>
+        </div>
+
+        <nav>
+            <div class="links container">
+                <i onclick="open_menu()" class="fa-solid fa-bars btn-open-menu"></i>
+                <ul id="menu">
+                    <span onclick="close_menu()" class="bg-overlay"></span>
+                    <i onclick="close_menu()" class="fa-regular fa-circle-xmark btn-close-menu"></i>
+                    <img class="logo-menu" src="img/logo-black.png" alt="">
+                    <li class="active"><a href="">Home</a></li>
+                    <li><a href="./all-products.html">all Products</a></li>
+                    <li><a href="">about US</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+                <div class="login-singup">
+                    <a href="">Login <i class="fa-solid fa-right-to-bracket"></i></a>
+                    <a href="">Singup <i class="fa-solid fa-user-plus"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="cart">
+        <div class="top-cart">
+            <h3>My cart <span> Item(s) in Cart</span></h3>
+            <span onclick="close_cart()" class="close-cart"><i class="fa-regular fa-circle-xmark"></i></span>
+        </div>
+        <div class="item-in-cart" id="cart-items">
+            <!-- Cart items will be injected here dynamically -->
+        </div>
+        <div class="bottom-cart">
+            <div class="total">
+                <p>Cart subtotal</p>
+                <div class="price-cart-total" id="cart-subtotal">$0.00</div>
+            </div>
+            <div class="bottom-cart-buttons">
+                <a href="#" class="btn-cart ">Proceed to checkout</a>
+                <button class="btn-cart trans-bg">Shop more</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <section class="slider">
+        <div class="container">
+            <div class="slid-bar">
+                <h2><i class="fa-solid fa-bars"></i> Shop by derparment</h2>
+                <a href="#">All Categories</a>
+                <a href="#">Best slider products</a>
+                <a href="#">New Arrivale</a>
+                <a href="#">Top 10 Offers</a>
+                <a href="#">Phones & Tablet</a>
+                <a href="#">Electronics & Digital</a>
+                <a href="#">Fashion & clothings</a>
+                <a href="#">Jewelry & Watches</a>
+                <a href="#">TV & Audio</a>
+            </div>
+
+
+            <!-- Swiper -->
+            <div class="slider-swp mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="#"><img src="img/slide1.jpg" alt=""></a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="#"><img src="img/slide2.jpg" alt=""></a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="#"><img src="img/slide3.jpg" alt=""></a>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-item">
+                <img src="img/features1.png" alt="">
+                <div class="text">
+                    <h4>Free shoping</h4>
+                    <p>Free shoping on all order</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <img src="img/features2.png" alt="">
+                <div class="text">
+                    <h4>Free shoping</h4>
+                    <p>Free shoping on all order</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <img src="img/features3.png" alt="">
+                <div class="text">
+                    <h4>Free shoping</h4>
+                    <p>Free shoping on all order</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <img src="img/features4.png" alt="">
+                <div class="text">
+                    <h4>Free shoping</h4>
+                    <p>Free shoping on all order</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <img src="img/features5.png" alt="">
+                <div class="text">
+                    <h4>Free shoping</h4>
+                    <p>Free shoping on all order</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="section banner">
+        <div class="container">
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-1.jpg" alt="">
+                </a>
+            </div>
+
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-2.jpg" alt="">
+                </a>
+            </div>
+
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-3.jpg" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="slide slide-sale">
+        <div class="container">
+            <div class="sale-sec mySwiper">
+                <div class="top-slide">
+                    <h2>on sale <span>product</span></h2>
+                </div>
+
+
+                <div id="swiper-items-sale" class="products swiper-wrapper">
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-pl.swiper-backface-hidden .swiper-slideus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <a href="#"><img src="img/product-9.jpg" alt="Product Image"></a>
+                            <img class="image-hover" src="img/iphone2.png" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="./item.html">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$580</span></p>
+                            <p class="old-price">$</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-4.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$160</span></p>
+                            <p class="old-price">$60</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-14.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-13.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$220</span></p>
+                            <p class="old-price">$170</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-16.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-17.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$320</span></p>
+                            <p class="old-price">$250</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-10.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-11.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$1100</span></p>
+                            <p class="old-price">$520</p>
+                        </div>
+                    </div>
+                    <!-- Add more products here following the same structure -->
+                </div>
+                <div class="swiper-button-next btn-Swip"></div>
+                <div class="swiper-button-prev btn-Swip"></div>
+            </div>
+
+            <div class="sale-sec mySwiper">
+
+
+                <div id="swiper-items-sale" class="products swiper-wrapper">
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/t-shirt-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/t-shirt-2.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$453</span></p>
+                            <p class="old-price">$30</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/shirt-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/shirt-2.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$420</span></p>
+                            <p class="old-price">$310</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/shere-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/shere-2.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$520</span></p>
+                            <p class="old-price">$240</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/code-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/code-2.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$320</span></p>
+                            <p class="old-price">$150</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/lancha-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/lancha-2.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$730</span></p>
+                            <p class="old-price">$367</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section banner banner-big">
+        <div class="container">
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-4.jpg" alt="">
+                </a>
+            </div>
+
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-5.jpg" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    
+    <section class="slide slide-sale">
+        <div class="container">
+            <div class="sale-sec mySwiper">
+                <div class="top-slide">
+                    <h2>Computer & Desktops <span>product</span></h2>
+                </div>
+
+
+                <div id="swiper-items-sale" class="products swiper-wrapper">
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-9.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/iphone2.png" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$580</span></p>
+                            <p class="old-price">$</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-4.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$160</span></p>
+                            <p class="old-price">$60</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-14.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-13.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$220</span></p>
+                            <p class="old-price">$170</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-16.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-17.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$320</span></p>
+                            <p class="old-price">$250</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-10.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-11.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$1100</span></p>
+                            <p class="old-price">$520</p>
+                        </div>
+                    </div>
+                    <!-- Add more products here following the same structure -->
+                </div>
+                <div class="swiper-button-next btn-Swip"></div>
+                <div class="swiper-button-prev btn-Swip"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="slide slide-sale">
+        <div class="container">
+            <div class="sale-sec mySwiper">
+                <div class="top-slide">
+                    <h2>Computer & Desktops <span>product</span></h2>
+                </div>
+
+
+                <div id="swiper-items-sale" class="products swiper-wrapper">
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-9.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/iphone2.png" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$580</span></p>
+                            <p class="old-price">$</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-1.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-4.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$160</span></p>
+                            <p class="old-price">$60</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-14.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-13.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$220</span></p>
+                            <p class="old-price">$170</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-16.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-17.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$320</span></p>
+                            <p class="old-price">$250</p>
+                        </div>
+                    </div>
+
+                    <div class="product swiper-slide">
+                        <div class="icons">
+                            <span class="share-item"><i class="fa-solid fa-share-from-square"></i></span>
+                            <span class="add-to-cart"><i class="fa-solid fa-cart-plus"></i></span>
+                            <span class="like-item"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+                        <span class="sale-percent">10%</span>
+                        <div class="img-product">
+                            <img src="img/product-10.jpg" alt="Product Image">
+                            <img class="image-hover" src="img/product-11.jpg" alt="Product Hover Image">
+                        </div>
+                        <h3 class="name-product">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+                        </h3>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="price">
+                            <p><span>$1100</span></p>
+                            <p class="old-price">$520</p>
+                        </div>
+                    </div>
+                    <!-- Add more products here following the same structure -->
+                </div>
+                <div class="swiper-button-next btn-Swip"></div>
+                <div class="swiper-button-prev btn-Swip"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="section banner">
+        <div class="container">
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-6.jpg" alt="">
+                </a>
+            </div>
+
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-7.jpg" alt="">
+                </a>
+            </div>
+
+            <div class="banner-img">
+                <div class="glass-hover"></div>
+                <a href="#">
+                    <img src="img/banner-8.jpg" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="newsletter">
+        <div class="container">
+            <div class="text">
+                <img src="img/icon_email.png" alt="">
+                <div class="content">
+                    <h4>Sing up to newsletter</h4>
+                    <p>Get email updates about our latter shop...and receive</p>
+                    <h6>$30 Caupon for first Shopping</h6>
+                </div>
+            </div>
+
+            <form action="" class="newletter-form">
+                <input type="email" placeholder="Inter Your email">
+                <button type="submit">subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="back-to-top">
+        <p>Back to top</p>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="big-row">
+                <img src="img/logo-white.png" alt="">
+                <div class="hotline">
+                    <i class="fa-solid fa-headset"></i>
+                    <div class="text">
+                        <h5>Hotline Free 24/24</h5>
+                        <h6>(+91) 938 985 9633</h6>
+                    </div>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, consectetur.</p>
+            </div>
+
+            <div class="row">
+                <h4>FAQs & Help</h4>
+                <div class="links">
+                    <a href="#">F.A.Q.'s</a>
+                    <a href="#">Ordering Tracking</a>
+                    <a href="#">Contacts</a>
+                    <a href="#">Events</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <h4>Shopping & Delivery</h4>
+                <div class="links">
+                    <a href="#">Delevery Information</a>
+                    <a href="#">Discount</a>
+                    <a href="#">Payment & Shopping</a>
+                    <a href="#">Estimated Delivery Time</a>
+                    <a href="#">Shopping Guide</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <h4>Information</h4>
+                <div class="links">
+                    <a href="#">Populer</a>
+                    <a href="#">Our Service</a>
+                    <a href="#">Your Acount</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Condition</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="bottom-footer">
+            <div class="container">
+                <p>Copyright &copy; <span>Topico.</span>all right reserved</p>
+                <div class="payment-img">
+                    <img src="img/payment-1.png" alt="">
+                    <img src="img/payment-2.png" alt="">
+                    <img src="img/payment-3.png" alt="">
+                    <img src="img/payment-4.png" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/items_home.js"></script>
+    <script>
+        // Select elements for cart updates
+        const cartItemCount = document.getElementById("cart-item-count");
+        const cartItemsContainer = document.getElementById("cart-items");
+        const cartSubtotal = document.getElementById("cart-subtotal");
+
+        // Initialize variables for cart
+        let cartItems = [];
+        let subtotal = 2;
+
+        // Format price as currency
+        function formatPrice(price) {
+            return `$${price.toFixed(2)}`;
+        }
+
+        // Add item to cart function
+        function addToCart(product) {
+            const productName = product.querySelector(".name-product a").textContent;
+            const productPrice = parseFloat(product.querySelector(".price span").textContent.replace("$", ""));
+            const productImage = product.querySelector(".img-product img").src;
+
+            // Update cart items and subtotal
+            const cartItem = { name: productName, price: productPrice, image: productImage };
+            cartItems.push(cartItem);
+            subtotal += productPrice;
+
+            // Refresh cart UI
+            updateCartUI();
+        }
+
+        // Remove item from cart function
+        function removeFromCart(index) {
+            subtotal -= cartItems[index].price; // Update subtotal
+            cartItems.splice(index, 1); // Remove item
+            updateCartUI(); // Refresh cart
+        }
+
+        // Update cart UI
+        function updateCartUI() {
+            cartItemsContainer.innerHTML = ""; // Clear existing items
+
+            cartItems.forEach((item, index) => {
+                const cartItem = document.createElement("div");
+                cartItem.classList.add("cart-item");
+
+                cartItem.innerHTML = `
+            <div class="cart-item-image">
+                <img src="${item.image}" alt="${item.name}">
+            </div>
+            <div class="cart-item-info">
+                <p class="cart-item-name">${item.name}</p>
+                <p class="cart-item-price">${formatPrice(item.price)}</p>
+                <button class="remove-item" onclick="removeFromCart(${index})">Remove</button>
+            </div>
+        `;
+                cartItemsContainer.appendChild(cartItem);
+            });
+
+            // Update cart count and subtotal
+            cartItemCount.textContent = cartItems.length;
+            cartSubtotal.textContent = formatPrice(subtotal);
+        }
+
+        // Add event listener for each "Add to Cart" button
+        document.querySelectorAll(".add-to-cart").forEach(cartButton => {
+            cartButton.addEventListener("click", event => {
+                const product = event.target.closest(".product");
+                addToCart(product);
+            });
+        });
+
+    </script>
+
+</body>
+
+</html>
